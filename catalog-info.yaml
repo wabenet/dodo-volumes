@@ -1,0 +1,11 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dodo-volumes
+  description: Adds support for managing volumes.
+
+spec:
+  type: library
+  lifecycle: experimental
+  owner: ole.claussen@wabenet.com
