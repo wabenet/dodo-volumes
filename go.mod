@@ -3,7 +3,7 @@ module github.com/wabenet/dodo-volumes
 go 1.24
 
 require (
-	cuelang.org/go v0.13.1
+	cuelang.org/go v0.13.2
 	github.com/hashicorp/go-hclog v1.6.3
 	github.com/hashicorp/go-multierror v1.1.1
 	github.com/spf13/cobra v1.9.1
